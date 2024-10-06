@@ -5,7 +5,7 @@
     <div style="margin-top: 10px;">
         <p>Desenvolvido por [Vitória Ranciaro] e [Maria Luiza Pereira Fernandes]</p>
     </div>
-    <div style="margin-top: 10px;">
-        
+    <div>
+        <p>&copy; 2024 Cometa Atlas | <a href="https://scalconenterprise.my.canva.site/cometa-atlas-project" style="color: #bfbfbf; text-decoration: none;">GitHub</a></p>
     </div>
 </footer>
