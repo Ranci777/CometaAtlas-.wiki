@@ -6,6 +6,6 @@
         <p>Desenvolvido por [Vitória Ranciaro] e [Maria Luiza Pereira Fernandes]</p>
     </div>
     <div>
-        <p>&copy; 2024 Cometa Atlas | <a href="https://scalconenterprise.my.canva.site/cometa-atlas-project" style="color: #bfbfbf; text-decoration: none;">GitHub</a></p>
+        <p>&copy; 2024 Cometa Atlas | <a href="https://scalconenterprise.my.canva.site/cometa-atlas-project" style="color: #bfbfbf; text-decoration: none;">Site de explicação do projeto</a></p>
     </div>
 </footer>
